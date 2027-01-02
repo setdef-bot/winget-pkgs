@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+PackageIdentifier: setdef.Fledge
+PackageVersion: 0.37.11
+Installers:
+- Architecture: arm64
+  InstallerUrl: https://github.com/setdef/Fledge/releases/download/v0.37.11/fledge-aarch64-mingw-ucrt.zip
+  InstallerSha256: D49F4A998635164651982A9797546A1351A144C7231E27352CFE206FE316D4D3
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: fledge-aarch64-mingw-ucrt\fledge.exe
+    PortableCommandAlias: fledge
+- Architecture: x64
+  InstallerUrl: https://github.com/setdef/Fledge/releases/download/v0.37.11/fledge-x64-mingw-ucrt.zip
+  InstallerSha256: CB3EF4642B86350E626F94BC7AE9530715C54084ADE30C3D6D25867D0C45B82E
+  InstallerType: zip
+  NestedInstallerType: portable
+  NestedInstallerFiles:
+  - RelativeFilePath: fledge-x64-mingw-ucrt\fledge.exe
+    PortableCommandAlias: fledge
+ManifestType: installer
+ManifestVersion: 1.28.0
